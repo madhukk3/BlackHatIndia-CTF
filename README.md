@@ -1,11 +1,12 @@
-# Black Hat India CTF — Challenge Write-ups
+# BLACK HAT INDIA // FIELD ARCHIVE
 
-**Team:** Knockout-club  
-**Result:** 9th place among 300+ teams in a 24-hour CTF competition.
+**Crew:** Knockout-club  
+**Finish:** 9th place out of 300+ teams  
+**Run:** 24-hour CTF competition
 
-This repository collects the team's completed challenge write-ups, solve paths, and available exploit code or copyable commands. Each completed challenge has its own Markdown file.
+Twenty-four hours on the wire. Hundreds of teams hunting the same weak seams. We finished ninth. This is our field log: recon, bugs, exploit paths, verified flags, and helper scripts where available.
 
-## Write-ups
+## Confirmed hits — 37 write-ups
 
 - [168 Handle Hunt](archive_twelve.md) — OSINT
 - [Aether Titan Allocator](aether-titan-allocator.md) — Pwnable
@@ -22,7 +23,7 @@ This repository collects the team's completed challenge write-ups, solve paths, 
 - [Dockview](dockview.md) — Cloud / Container
 - [Echo Format Vault](echo-format-vault.md) — Pwnable
 - [Flour & Ember](flour-and-ember.md) — Web
-- [Flying Blind](flying-blind.md) — Pwnable; includes a standalone Python solver
+- [Flying Blind](flying-blind.md) — Pwnable; standalone Python solver
 - [Heap House of Force](heap-house-of-force.md) — Pwnable
 - [HeapVault / MARROW](heapvault-marrow.md) — Pwnable
 - [Historic Infrastructure Workup](domain-dig.md) — OSINT / DNS
@@ -45,10 +46,15 @@ This repository collects the team's completed challenge write-ups, solve paths, 
 - [Waystation](waystation-writeup.md) — Mobile
 - [Whispering Gallery](whispering-gallery.md) — Pwnable
 
-## Drafts
+## Unverified notes
 
-- [DigitGuard](digitguard-draft.md) — the supplied solve notes show a successful adversarial image, but omit the server response and flag.
+These are analysis notes or unfinished work. They are not counted as solved challenges.
 
-## Scope
+- [Elementia II](elementia-ii.md) — conceptual note
+- [Mirror Mirror](mirror-mirror.md) — conceptual note
+- [Role Hop](role-hop.md) — conceptual note
+- [Sort Yourself Out](sort-yourself-out.md) — conceptual note
+- [DigitGuard](digitguard-draft.md) — attack notes report a successful adversarial image, but the supplied text omitted the server response and flag.
+- Aether RSA Fault Notary and Aether Sentinel C2 — attempted; no verified flag recorded.
 
-This index covers the 37 completed challenge write-ups with verified flags in this folder. Four conceptual notes (Elementia II, Mirror Mirror, Role Hop, and Sort Yourself Out) are kept separately and are not counted as verified solves. Aether RSA Fault Notary and Aether Sentinel C2 were attempted but did not reach a verified flag, so they are not listed as completed challenges.
+Every confirmed hit links to its own write-up. If a solver or artifact is needed to reproduce a run, check the adjacent files and the solve/ directory.
