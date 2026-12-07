@@ -7,7 +7,7 @@
 
 Twenty-four hours on the wire. Hundreds of teams hunting the same weak seams. We finished ninth. This is our field log: recon, bugs, exploit paths, verified flags, and helper scripts where available.
 
-## 
+## Some of the write ups 
 
 - [168 Handle Hunt](archive_twelve.md) — OSINT
 - [Aether Titan Allocator](aether-titan-allocator.md) — Pwnable
@@ -56,6 +56,5 @@ These are analysis notes or unfinished work. They are not counted as solved chal
 - [Role Hop](role-hop.md) — conceptual note
 - [Sort Yourself Out](sort-yourself-out.md) — conceptual note
 - [DigitGuard](digitguard-draft.md) — attack notes report a successful adversarial image, but the supplied text omitted the server response and flag.
-- Aether RSA Fault Notary and Aether Sentinel C2 — attempted; no verified flag recorded.
 
 Every confirmed hit links to its own write-up. If a solver or artifact is needed to reproduce a run, check the adjacent files and the solve/ directory.
