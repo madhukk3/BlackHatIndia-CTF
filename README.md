@@ -7,7 +7,7 @@
 
 Twenty-four hours on the wire. Hundreds of teams hunting the same weak seams. We finished ninth. This is our field log: recon, bugs, exploit paths, verified flags, and helper scripts where available.
 
-## Confirmed hits
+## 
 
 - [168 Handle Hunt](archive_twelve.md) — OSINT
 - [Aether Titan Allocator](aether-titan-allocator.md) — Pwnable
