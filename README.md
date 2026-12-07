@@ -2,7 +2,8 @@
 
 **Crew:** Knockout-club  
 **Finish:** 9th place out of 300+ teams  
-**Run:** 24-hour CTF competition
+**Run:** 24-hour CTF competition  
+**Scoreboard:** **114**/109 challenges solved · **59,750**/54,850 points
 
 Twenty-four hours on the wire. Hundreds of teams hunting the same weak seams. We finished ninth. This is our field log: recon, bugs, exploit paths, verified flags, and helper scripts where available.
 
